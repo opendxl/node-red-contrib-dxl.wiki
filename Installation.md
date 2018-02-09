@@ -12,7 +12,7 @@ cd ~/.node-red
 For Windows, run the following command:
 
 ```sh
-cd %HOME%\.node-red
+cd %HOMEPATH%\.node-red
 ```
 
 To install the Node-RED OpenDXL contribution package via
