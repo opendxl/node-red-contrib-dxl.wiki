@@ -10,16 +10,17 @@ I do to debug them?</a>
 
 >**A:** The following steps are generally useful for debugging the client/samples:
 > * Ensure that the
->   [prerequisites for the OpenDXL JavaScript Client](https://github.com/opendxl/opendxl-client-javascript/wiki/Prerequisites)
+>   [prerequisites for the OpenDXL JavaScript Client](https://opendxl.github.io/opendxl-client-javascript/jsdoc/tutorial-installation.html)
 >   have been met.
 > * Look for dxl-related messages in the
 >   [Node-RED log file](https://nodered.org/docs/user-guide/logging). For
 >   example, you may see a message similar to the following if a missing or
->   incomplete [DXL client configuration](Client-Configuration) has been associated
->   with any DXL nodes:
+>   incomplete
+>   [DXL client configuration](https://opendxl.github.io/node-red-contrib-dxl/jsdoc/tutorial-configuration.html)
+>   has been associated with any DXL nodes:
 >   ```
 >   [error] [dxl-client:8c971a39.52eda] DxlError: Unable to read config file: ENOENT: no such file or directory, open '/root/.node-red/dxlclient.config'
->   [error] [dxl-event out:Send event to DXL fabric] Missing client configuration
+>   [error] [dxl-core-event out:Send event to DXL fabric] Missing client configuration
 >   ``` 
 
 **Q:** <a name="example-import-failure">When I select an example to import into the Node-RED UI, why 
