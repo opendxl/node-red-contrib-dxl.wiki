@@ -5,8 +5,12 @@
 * [[Overview]]
 * [[Prerequisites]]
 * [Latest Release](https://github.com/opendxl/node-red-contrib-dxl/releases/latest)
-* [SDK Documentation](https://opendxl.github.io/node-red-contrib-dxl/jsdoc)
 * [[FAQ]]
+
+**Documentation**
+* [SDK Documentation](https://opendxl.github.io/node-red-contrib-dxl/jsdoc)
+  * [Installation](https://opendxl.github.io/node-red-contrib-dxl/jsdoc/tutorial-installation.html)
+  * [Client Configuration](https://opendxl.github.io/node-red-contrib-dxl/jsdoc/tutorial-configuration.html)
 
 **SDK Modules**
 
