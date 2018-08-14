@@ -1,7 +1,14 @@
 To use the Node-RED OpenDXL contribution package, the following prerequisites
 must be satisfied:    
 
-* Node-RED must be installed. For more information, see
+* Node-RED must be installed.
+ 
+  The [OpenDXL Node-RED Docker](https://github.com/opendxl/opendxl-node-red-docker)
+  repository provides instructions on how create a Node-RED container in
+  [Docker](https://www.docker.com/), with the Node-RED OpenDXL contribution
+  package installed automatically.
+ 
+  For more information on other Node-RED installation approaches, see
   <https://nodered.org/docs/getting-started/installation>.
   
   > **Note**: In order to be able to import examples properly from the Node-RED
